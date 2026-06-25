@@ -1,2 +1,12 @@
-# REALTIONAL_DATABASES
-A collection of projects and exercises from the freeCodeCamp Relational Databases Certification, covering SQL, PostgreSQL, Bash scripting, and database design through hands-on, real-world applications.
+# Relational Databases
+
+Projects and exercises from the freeCodeCamp Relational Databases certification.
+
+### What's inside
+- SQL and PostgreSQL
+- Database design
+- Bash scripting
+- Hands-on projects
+
+### Course
+[freeCodeCamp Relational Databases](https://www.freecodecamp.org)
